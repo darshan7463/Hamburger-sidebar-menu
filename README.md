@@ -13,4 +13,4 @@ A responsive sidebar navigation menu built using HTML and CSS.
 - CSS3
 
 ## Author
-Darshan Sarodegit 
+Darshan Sarode
